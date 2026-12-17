@@ -2,17 +2,17 @@ module go.etcd.io/etcd/pkg/v3
 
 go 1.27.0
 
-toolchain go1.27.5
+toolchain go1.27.4
 
 require (
-	github.com/creack/pty v1.1.24
-	github.com/dustin/go-humanize v1.1.0
+	github.com/creack/pty v1.1.18
+	github.com/dustin/go-humanize v1.0.1
 	github.com/spf13/cobra v1.10.2
-	github.com/spf13/pflag v1.1.0
+	github.com/spf13/pflag v1.0.10
 	github.com/stretchr/testify v1.11.1
-	go.etcd.io/etcd/client/pkg/v3 v3.7.5
-	go.uber.org/zap v1.28.0
-	google.golang.org/grpc v1.86.0
+	go.etcd.io/etcd/client/pkg/v3 v3.6.13
+	go.uber.org/zap v1.27.0
+	google.golang.org/grpc v1.85.0
 )
 
 require (
@@ -21,10 +21,10 @@ require (
 	github.com/inconshreveable/mousetrap v1.1.0 // indirect
 	github.com/pmezard/go-difflib v1.0.0 // indirect
 	go.uber.org/multierr v1.11.0 // indirect
-	golang.org/x/net v0.65.0 // indirect
-	golang.org/x/sys v0.51.0 // indirect
-	golang.org/x/text v0.45.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261214173527-5f09e1c32006 // indirect
+	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/text v0.44.0 // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20260817212433-ac3dfec99bb1 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
